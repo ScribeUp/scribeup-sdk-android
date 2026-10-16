@@ -4,6 +4,13 @@ All notable changes to the ScribeUp Android SDK are documented here, organized b
 
 ---
 
+## [0.14.0](https://repo1.maven.org/maven2/io/scribeup/scribeupsdk/0.14.0/)
+
+### Removed
+- Removed the Datadog SDK dependency. The SDK no longer bundles Datadog or its transitive dependencies.
+
+---
+
 ## [0.13.0](https://repo1.maven.org/maven2/io/scribeup/scribeupsdk/0.13.0/)
 
 ### Breaking
