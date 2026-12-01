@@ -4,13 +4,21 @@ All notable changes to the ScribeUp Android SDK are documented here, organized b
 
 ---
 
+## [0.15.0](https://repo1.maven.org/maven2/io/scribeup/scribeupsdk/0.15.0/)
+
+### Fixed
+- Apps that minify release builds with R8 crashed when opening the SDK with "Invalid
+  TypeToken; must specify type parameters". The SDK now includes the required R8 rules.
+
+---
+
 ## [0.14.3](https://repo1.maven.org/maven2/io/scribeup/scribeupsdk/0.14.3/)
 
 ### Fixed
 - Apps built with Android Gradle Plugin 9 and R8 minification crashed at startup with
   "Failed to create an instance of class androidx.work.impl.WorkDatabase". R8 in AGP 9
   removes the constructor that WorkManager's Room database is created through. The SDK
-  now ships an R8 rule that keeps it, so no changes are needed in your app.
+  now includes an R8 rule that keeps it.
 
 ---
 
